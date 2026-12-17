@@ -1,3 +1,5 @@
+## 该版本已归档，请转到https://github.com/SaharaMiyoko/lbcompat
+
 # LyricsBlossom Linux 兼容层
 
 这个仓库是 LyricsBlossom 的 Linux 运行层。它加载 arm64 Mach-O，在 x86-64 Linux 上执行，并把程序用到的三套 macOS 接口换成这台机器上的对应物：
@@ -60,4 +62,4 @@ Metal 着色器只覆盖一条通用路径：清屏，加上按顶点序号画�
 
 SHA256 向量指令和个别后期才碰到的编码，以解释器当前的实现为准；遇到未实现的指令时，运行会停在该指令的地址上。
 
-本仓库以 GNU GPL v3 或更高版本授权。
+本仓库以 GNU LGPL v3 或更高版本授权。
